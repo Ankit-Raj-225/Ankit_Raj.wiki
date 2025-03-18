@@ -30,3 +30,16 @@ Activity 1 |  
 5 |                                     | GRIP TO HOLD THE FRUIT
 6 |                                     | RPM OF THE ROTATING ARM
 7 |                                     | ADJUSTMENT TO FRUIT SIZE
+
+
+
+
+| Serial No. | Subfunctions            | Means 1              | Means 2              | Means 3               | Means 4                    |
+|------------|-------------------------|----------------------|----------------------|-----------------------|----------------------------|
+| 1          | FRUIT DETECTION         | ULTRASONIC SENSOR    | FORCE SENSOR         | RGB CAMERA            | USER CONTROL               |
+| 2          | OBSTACLE SENSING        | IR SENSOR            | TIME OF FLIGHT SENSOR| PHYSICAL CONTACT      | USER CONTROL               |
+| 3          | MOVEMENT OF THE BOT     | WHEELED BOTS         | COUNTERWEIGHT SYSTEM | AERIAL DISPLACEMENT   | TRACKED MOTION             |
+| 4          | STORAGE                 | BASKET               | TRAILER/CART         | SOFT PADDING          | CLIMATE CONTROLLED STORAGE |
+| 5          | GRIP                    | SUCTION PULL         | CUTTING AND HOLDING  | ROTATING AND HOLDING  | TWO FINGER PULLING         |
+| 6          | ROTATION OF ARM         | FINGERED GRIPPERS    | VACUUM GRIPPERS      |                       |                            |
+| 7          | ARM ADJUSTMENT          | ROTATIONAL MOTION    | ANGLE ADJUSTMENT     | LINEAR ACTUATORS      | HEIGHT ADJUSTMENT          |
