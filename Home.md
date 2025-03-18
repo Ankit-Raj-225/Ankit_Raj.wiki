@@ -21,3 +21,12 @@
 | 19  | Will the bot move sideward based on fruit detection    | Yes                                                | Yes       |          |            |
 
 
+Activity 1 |  
+  | Functions from User Perspective     | Functions from Designer perspective
+1 | PLUCKING THE FRUIT                  | FRUIT DETECTION
+2 |                                     | FRUIT STORAGE
+3 |                                     | OBSTACLE SENSING
+4 |                                     | MOVEMENT OF THE BOT
+5 |                                     | GRIP TO HOLD THE FRUIT
+6 |                                     | RPM OF THE ROTATING ARM
+7 |                                     | ADJUSTMENT TO FRUIT SIZE
