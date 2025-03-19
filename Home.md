@@ -1,3 +1,20 @@
+# Team Information
+
+| **Sl. No** | **Name** | **Roll No** | **USN**      |
+|------------|----------|-------------|--------------|
+| 1          |Parvatappa| 9           | 01fe24bcs    |
+| 2          |Tejas     | 11          | 01fe24bcs    | 
+| 3          |Subhash   | 24          | 01fe24bcs    |
+| 4          |Ankit     | 25          | 01fe24bcs    |
+| 5          |Prithvi   | 57          | 01fe24bcs    | 
+
+Guide              | Team Guide Name   |
+
+
+
+
+
+
 | No. | Questions                                              | Answers                                            | Objective | Function | Constraint |
 |-----|--------------------------------------------------------|----------------------------------------------------|-----------|----------|------------|
 | 1   | What it will pluck                                     | Fruits                                             |           | Yes      |            |
@@ -21,15 +38,21 @@
 | 19  | Will the bot move sideward based on fruit detection    | Yes                                                | Yes       |          |            |
 
 
-Activity 1 |  
-  | Functions from User Perspective     | Functions from Designer perspective
-1 | PLUCKING THE FRUIT                  | FRUIT DETECTION
-2 |                                     | FRUIT STORAGE
-3 |                                     | OBSTACLE SENSING
-4 |                                     | MOVEMENT OF THE BOT
-5 |                                     | GRIP TO HOLD THE FRUIT
-6 |                                     | RPM OF THE ROTATING ARM
-7 |                                     | ADJUSTMENT TO FRUIT SIZE
+# Activity 1: Functions from User and Designer Perspectives
+
+The following table outlines the functions from both the **User Perspective** and the **Designer Perspective** for **TEAM5**.
+
+| **SL. No.** | **Functions from User Perspective** | **Functions from Designer Perspective**     |
+|-------------|------------------------------------|----------------------------------------------|
+| 1           | Plucking the fruit                 |Fruit Detection                               |
+| 2           |                                    |Fruit Storage                                 |
+| 3           |                                    |Obstacle Sensing                              |
+| 4           |                                    |Movement of the bot                           |
+| 5           |                                    |Grip to hold the fruit                        |
+| 6           |                                    |RPM of the rotating arm                       |
+| 7           |                                    |Adjustment to fruit size                      |
+
+
 
 
 
@@ -43,3 +66,64 @@ Activity 1 |  
 | 5          | GRIP                    | SUCTION PULL         | CUTTING AND HOLDING  | ROTATING AND HOLDING  | TWO FINGER PULLING         |
 | 6          | ROTATION OF ARM         | FINGERED GRIPPERS    | VACUUM GRIPPERS      |                       |                            |
 | 7          | ARM ADJUSTMENT          | ROTATIONAL MOTION    | ANGLE ADJUSTMENT     | LINEAR ACTUATORS      | HEIGHT ADJUSTMENT          |
+
+
+
+| **Design Objectives**     | **Weights** | **Design 1** | **Design 2** | **Design 3** | **Design 4** |
+|---------------------------|-------------|--------------|--------------|--------------|--------------|
+| **Safety**                | 9           | 0            | ++           | DATUM        | ,+           |
+| **Ease of use**           | 7           | --           | +            | DATUM        | -            |
+| **Portability**           | 5           | +            | +            | DATUM        | -            |
+| **Use of standard parts** | 6           | -            | -            | DATUM        | -            |
+| **Cost**                  | 6           | --           | -            | DATUM        | -            |
+| **Score (+)**             |             | 5            | 30           | 0            | 9            |
+| **Score (-)**             |             | -32          | -12          | 0            | -22          |
+| **Total**                 |             | -27          | 18           | 0            | -13          |
+
+
+
+# Justification for the Scores Given
+
+The table below explains the scores assigned to each design based on specific objectives such as Safety, Ease of Use, Portability, Use of Standard Parts, and Cost. The justifications for the scores are also provided for each design.
+
+|Design No.| Objective             |Score| **Justification for the Score**                                                                                                                                            |
+|--------- |-----------------------|----|----------------------------------------------------------------------------------------|
+|Design 1  | Battery Indicator     |8/10| The battery indicator is clear and easy to read. It provides accurate feedback, but might be slightly bulky in design.|
+|          | Ease of Use           |8/10| The design is simple, but could benefit from clearer instructions or a more intuitive interface.|
+|          | Portability           |8/10| Very portable with a compact design that makes it easy to carry and store. It’s lightweight and fits well in small spaces.                                                              |
+|          | Use of Standard Parts |8/10| Standard parts are used, which makes the design reliable and easy to replace or repair. However, a couple of custom parts were required.                                               |
+|          | Cost                  |8/10| The cost is slightly higher than expected due to the use of some custom components and materials. It could be more affordable with more standardization.                             |
+|Design 2  | Safety                |8/10| This design incorporates excellent safety features, including overload protection and proper insulation, reducing risk.                                                               |
+|          | Ease of Use           |8/10| The design is functional but requires more user interaction and some prior knowledge to operate efficiently.                                                                            |
+|          | Portability           |8/10| The design is moderately portable; however, it's slightly larger and bulkier than other designs, making transportation a little more challenging.                                       |
+|          | Use of Standard Parts |8/10| Uses predominantly standard parts, making it easy to repair and maintain. The use of non-standard parts was minimal.                                                                  |
+|          | Cost                  |8/10| The use of high-end safety components raised the cost, making this design less affordable compared to others.                                                                          |
+| Design 3 | Safety                |8/10| The design has adequate safety features but could be improved by adding more advanced fail-safe mechanisms.                                                                            |
+|          | Ease of Use           |8/10| This design is user-friendly, with straightforward controls and minimal setup required.                                                                                               |
+|          | Portability           |8/10| Compact and easy to transport. The lightweight structure and foldable components add to its portability.                                                                               |
+|          | Use of Standard Parts |8/10| Standard parts are used, but a few custom components could make repairs or replacements more challenging.                                                                              |
+|          | Cost                  |8/10| Reasonably priced, though slightly more expensive due to custom parts and premium materials.                                                                                           |
+|Design 4  | Safety                |8/10| The design includes basic safety features, but lacks advanced safety mechanisms like automatic shutoffs or protection against extreme conditions.                                      |
+|          | Ease of Use           |8/10| Moderately user-friendly, though it could benefit from more intuitive controls and clearer user guidance.                                                                              |
+|          | Portability           |8/10| The design is bulkier, making it harder to transport. The size limits its overall portability.                                                                                        |
+|          | Use of Standard Parts |8/10| Very high use of standard parts, ensuring ease of repairs and replacement. Few non-standard components.                                                                                |
+|          | Cost                  |8/10| The cost is low compared to other designs due to the reliance on standard, inexpensive materials.                                                                                    |
+
+
+
+# Product Architecture - Functional Clustering
+
+### **Activity 2.1: Functional Clustering**
+
+The following table outlines the functional clusters and their corresponding subsystems for the **Fruit Plucking Bot**.
+
+| **SL. No.** | **Functional Cluster**            | **Subsystems**                                | **Description**                                                                                                               |
+|-------------|-----------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| 1           | **Power Supply & Management**    | Power Supply, Battery Management, Charging System | Provides and manages power to the bot, ensuring it can function for extended periods and recharges when necessary.             |
+| 2           | **Movement & Navigation**        | Motors, Wheels, Steering Mechanism, Positioning System (GPS) | Responsible for the movement of the bot, allowing it to navigate the environment, find fruit, and position itself.            |
+| 3           | **Fruit Detection & Identification** | Cameras, Sensors (e.g., RGB, Depth), AI/Computer Vision | Uses sensors and computer vision to detect ripe fruits and distinguish them from other objects.                                |
+| 4           | **Gripping & Plucking Mechanism**| Grippers, Actuators, Cutting Mechanism, Sensors | Mechanism responsible for gripping the fruit and cutting or plucking it from the tree or plant.                                |
+
+
+
+
