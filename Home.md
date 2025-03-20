@@ -178,6 +178,10 @@ The table below explains the scores assigned to each design based on specific ob
 |          | Cost                  |8/10| The cost is low compared to other designs due to the reliance on standard, inexpensive materials.                                                                                    |
 
 
+Activity 2.1   Functional Clustering
+
+
+![](https://sigmawire.net/i/03/YAx2r7.jpg)
 
 # Activity 2.2 : Subsystem List
 
