@@ -2,11 +2,11 @@
 
 | **Sl. No** | **Name** | **Roll No** | **USN**      |
 |------------|----------|-------------|--------------|
-| 1          |Parvatappa| 9           | 01fe24bcs    |
-| 2          |Tejas     | 11          | 01fe24bcs    | 
-| 3          |Subhash   | 24          | 01fe24bcs    |
-| 4          |Ankit     | 25          | 01fe24bcs    |
-| 5          |Prithvi   | 57          | 01fe24bcs    | 
+| 1          |Parvatappa| 9           | 01fe24bcs142    |
+| 2          |Tejas     | 11          | 01fe24bcs144    | 
+| 3          |Subhash   | 24          | 01fe24bcs094    |
+| 4          |Ankit     | 25          | 01fe24bcs095    |
+| 5          |Prithvi   | 57          | 01fe24bcs021    | 
 
 **Team Guide Name---------Dr.Prasanth Sir**
 
@@ -148,24 +148,27 @@ This activity focuses on the interaction details, including how the system compo
 Duration: 15 mins
 
 
-# Identifying Unit
+#
 
-| Spatial | SENSING UNIT | STORAGE UNIT |              
-|---------|--------------|--------------|
-| Data    | TICK         |              |
-| Material|              |              |
+| Identifying Unit  | SENSING UNIT | STORAGE UNIT |              
+|-------------------|--------------|--------------|
+| Spatial           |              |              |
+| Data              | TICK         |              |
+| Material          |              |              |
 
-# Storing Unit
+#
 
-| Spatial | NAVIGATING UNIT | IDENTIFYING UNIT |
-|---------|-----------------|------------------|
-| Data    |                 | TICK             |
-| Material|                 |                  |
+| Storing Unit | NAVIGATING UNIT | IDENTIFYING UNIT |
+|--------------|-----------------|------------------|
+| Spatial      |   TICK          |                  |
+| Data         |                 |                  |
+| Material     |                 |                  |
 
-# Plucking Unit
+# 
 
-| Spatial | STORAGE UNIT | MECHANICS UNIT |
-|---------|--------------|----------------|
-| Data    |              | TICK           |
-| Material|              | TICK           |
+| Plucking Unit  | STORAGE UNIT | MECHANICS UNIT |
+|----------------|--------------|----------------|
+| Spatial        |              |                |
+| Data           |              | TICK           |
+| Material       |              | TICK           |
 
