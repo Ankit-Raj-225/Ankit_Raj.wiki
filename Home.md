@@ -68,6 +68,26 @@ The following table outlines the functions from both the **User Perspective** an
 | 7          | ARM ADJUSTMENT          | ROTATIONAL MOTION    | ANGLE ADJUSTMENT     | LINEAR ACTUATORS      | HEIGHT ADJUSTMENT          |
 
 
+# Concept Design
+
+| Serial No. | Subfunctions              | Concept 1             | Concept 2             | Concept 3             | Concept 4              |
+|------------|---------------------------|-----------------------|-----------------------|-----------------------|------------------------|
+| 1          | FRUIT DETECTION            | FORCE SENSOR          | ULTRASONIC SENSOR     | RGB CAMERA            | RGB CAMERA             |
+| 2          | OBSTACLE SENSING           | PHYSICAL CONTACT      | IR SENSOR             | IR SENSOR             | USER CONTROL           |
+| 3          | MOVEMENT OF THE BOT        | WHEELED BOTS          | TRACKED MOTION        | WHEELED BOTS          | COUNTERWEIGHT SYSTEM   |
+| 4          | STORAGE                    | BASKET                | SOFT PADDING AND CUSHIONING | BASKET          | CLIMATE CONTROLLED STORAGE |
+| 5          | GRIP                       | TWO FINGER PULLING    | CUTTING AND HOLDING   | TWO FINGER PULLING    | ROTATING AND HOLDING   |
+| 6          | ROTATION OF ARM            | FINGERED GRIPPERS     | VACUUM GRIPPERS       | FINGERED GRIPPERS     | VACUUM GRIPPERS        |
+| 7          | ARM ADJUSTMENT             | ANGLE AND ORIENTATION ADJUSTMENT | HEIGHT ADJUSTMENT  | ROTATIONAL MOTION      | ROTATIONAL MOTION      |
+
+
+# Activity 2 - Function Tree
+
+
+
+
+
+
 
 | **Design Objectives**     | **Weights** | **Design 1** | **Design 2** | **Design 3** | **Design 4** |
 |---------------------------|-------------|--------------|--------------|--------------|--------------|
@@ -111,19 +131,41 @@ The table below explains the scores assigned to each design based on specific ob
 
 
 
-# Product Architecture - Functional Clustering
+# Activity 2.2 : Subsystem List
 
-### **Activity 2.1: Functional Clustering**
-
-The following table outlines the functional clusters and their corresponding subsystems for the **Fruit Plucking Bot**.
-
-| **SL. No.** | **Functional Cluster**            | **Subsystems**                                | **Description**                                                                                                               |
-|-------------|-----------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| 1           | **Power Supply & Management**    | Power Supply, Battery Management, Charging System | Provides and manages power to the bot, ensuring it can function for extended periods and recharges when necessary.             |
-| 2           | **Movement & Navigation**        | Motors, Wheels, Steering Mechanism, Positioning System (GPS) | Responsible for the movement of the bot, allowing it to navigate the environment, find fruit, and position itself.            |
-| 3           | **Fruit Detection & Identification** | Cameras, Sensors (e.g., RGB, Depth), AI/Computer Vision | Uses sensors and computer vision to detect ripe fruits and distinguish them from other objects.                                |
-| 4           | **Gripping & Plucking Mechanism**| Grippers, Actuators, Cutting Mechanism, Sensors | Mechanism responsible for gripping the fruit and cutting or plucking it from the tree or plant.                                |
+| SL. No. | Subsystem      |
+|---------|----------------|
+| 1       | Sensing unit   |
+| 2       | Navigation unit|
+| 3       | Storage unit   |
+| 4       | Mechanics unit |
 
 
+# Activity 3: Interaction Details
 
+This activity focuses on the interaction details, including how the system components or subsystems communicate with each other and how the bot interacts with its environment.
+
+Duration: 15 mins
+
+
+# Identifying Unit
+
+| Spatial | SENSING UNIT | STORAGE UNIT |              
+|---------|--------------|--------------|
+| Data    | TICK         |              |
+| Material|              |              |
+
+# Storing Unit
+
+| Spatial | NAVIGATING UNIT | IDENTIFYING UNIT |
+|---------|-----------------|------------------|
+| Data    |                 | TICK             |
+| Material|                 |                  |
+
+# Plucking Unit
+
+| Spatial | STORAGE UNIT | MECHANICS UNIT |
+|---------|--------------|----------------|
+| Data    |              | TICK           |
+| Material|              | TICK           |
 
